@@ -1,2 +1,1 @@
-oiadass
-s
+app name= oi
