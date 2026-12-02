@@ -1,1 +1,1 @@
-app name= oi
+app name= oioioi
